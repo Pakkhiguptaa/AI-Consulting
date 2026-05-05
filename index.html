@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pakhi Gupta · AI Consulting</title>
+  <meta name="description" content="Custom AI systems for everyday work. Free consult or £200 full build." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Crayon texture overlay — fixed over everything -->
+  <div class="crayon-overlay" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <span class="nav-logo">Pakhi Gupta</span>
+      <a href="#book" class="nav-cta">Book a Free Call</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">// AI Consulting</p>
+      <h1>Custom AI systems<br />for everyday work.</h1>
+      <p class="hero-strapline">I analyse your business to help with implementation of systems that drive growth, so you can work fast and live slow.</p>
+      <div class="hero-btns">
+        <a href="#book" class="btn-dark">Book a Free Call</a>
+        <a href="#pricing" class="btn-outline-dark">See Pricing ↓</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <p class="label">// Pricing</p>
+      <h2>Choose your plan.</h2>
+      <div class="cards">
+
+        <div class="card">
+          <div class="card-top">
+            <span class="card-tier">Free</span>
+            <div class="price">£0</div>
+          </div>
+          <h3>AI Consultation</h3>
+          <p class="card-desc">We talk through your business, I identify where AI makes sense, and give you a clear tech stack and implementation roadmap. You build it yourself.</p>
+          <ul>
+            <li>Business & workflow audit</li>
+            <li>AI gap identification</li>
+            <li>Tech stack recommendation</li>
+            <li>Implementation roadmap</li>
+          </ul>
+          <a href="#book" class="btn-outline-dark">Book Free Call →</a>
+        </div>
+
+        <div class="card card--featured">
+          <div class="card-top">
+            <span class="card-tier">One-time</span>
+            <div class="price">£200</div>
+          </div>
+          <h3>Consult + Build</h3>
+          <p class="card-desc">Everything in the free consult, plus I build the AI product for your business. Delivered, tested, and handed over with a walkthrough call.</p>
+          <ul>
+            <li>Everything in Free Consult</li>
+            <li>Custom AI product build</li>
+            <li>Fully delivered & tested</li>
+            <li>Handover walkthrough call</li>
+            <li>2 weeks post-launch support</li>
+          </ul>
+          <a href="#book" class="btn-dark">Get Started →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOK -->
+  <section class="book" id="book">
+    <div class="container">
+      <div class="book-inner">
+        <div class="book-left">
+          <p class="label">// Book a Call</p>
+          <h2>Get in touch.</h2>
+          <div class="book-tags">
+            <span>30-minute call</span>
+            <span>Response within 24h</span>
+            <span>Remote · worldwide</span>
+          </div>
+        </div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/xrejqvnd" method="POST">
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Jane Smith" required />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="jane@company.com" required />
+            </div>
+          </div>
+          <div class="field">
+            <label for="interest">I'm interested in…</label>
+            <select id="interest" name="interest" required>
+              <option value="" disabled selected>Select one</option>
+              <option value="free">Free Consultation</option>
+              <option value="build">Consult + Build (£200)</option>
+              <option value="unsure">Not sure, let's talk</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">What's your business and what would you like to change?</label>
+            <textarea id="message" name="message" rows="4" placeholder="e.g. I run a bookkeeping firm and spend hours a week on client emails..." required></textarea>
+          </div>
+          <button type="submit" class="btn-dark btn-full" id="submit-btn">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-loading" hidden>Sending…</span>
+          </button>
+          <div class="form-success" id="form-success" hidden>
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.4"/><path d="M8 12l3 3 5-5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Thank you! I'll be in touch within 24 hours.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p class="footer-name">Pakhi Gupta</p>
+      <p class="footer-copy">&copy; 2025 · AI Consulting</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
