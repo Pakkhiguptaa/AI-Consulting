@@ -1,10 +1,10 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --pink:       #F07088;
-  --pink-deep:  #E0506A;
-  --pink-light: #F8A0B0;
-  --pink-pale:  #FCE0E6;
+  --pink:       #FFB6C1;
+  --pink-deep:  #E8899A;
+  --pink-light: #FFD1DC;
+  --pink-pale:  #FFF0F3;
   --dark:       #1A0A0C;
   --brown:      #4A2018;
   --cream:      #FFF5F0;
